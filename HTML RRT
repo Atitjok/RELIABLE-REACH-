@@ -1,0 +1,43 @@
+<section class="contact">
+
+<h1>Contact Reliable Reach Trading Ltd</h1>
+
+<div class="contact-box">
+
+<div class="contact-info">
+
+<h2>Get In Touch</h2>
+
+<p><strong>Chief Executive Officer</strong></p>
+
+<p>Eng. Maan Bheer</p>
+
+<p>📞 +91 6359675718</p>
+
+<p>📧 samsonmaanbher@gmail.com</p>
+
+<p>📧 MBheer@reliablereachtrading.com</p>
+
+</div>
+
+<div class="contact-form">
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="text" placeholder="Subject">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
